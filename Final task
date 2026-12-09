@@ -1,0 +1,162 @@
+<DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>تقرير تطبيقات الإنترنت</title>
+  
+  <style>
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background-color: #eef2f7;
+    color: #222;
+    line-height: 1.9;
+}
+    
+ h1 { font-size: 28px; margin-bottom: 15px; line-height: 1.5; }
+p { font-size: 17px; margin-bottom: 8px; }
+
+button {
+    background-color: #00b894;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    margin: 8px 5px;
+    font-size: 16px;
+    border-radius: 10px;
+    cursor: pointer;}
+
+button { background-color: #019875; }
+
+ h2 { color: #0a2540; margin-bottom: 12px; font-size: 24px; }
+h3 { color: #0984e3; margin: 18px 0 8px; font-size: 20px; }
+ p,li { font-size: 17px; margin-bottom: 10px; }
+ul { padding-right: 20px; margin-bottom: 10px; }
+
+img { width: 100%; border-radius: 12px; margin-top: 10px; }
+
+table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+th, td { border: 1px solid #ddd; padding: 12px; text-align: center; }
+th { background-color: #0a2540; color: white; }
+dark-mode {
+    background-color: #1e272e;
+    color: white;
+}
+.dark-mode .card {
+    background-color: #2f3640;
+    color: white;
+}
+.dark-mode .card h2 {
+    color: #00d2a8;
+}
+    
+    </style>
+  
+</head>
+<body>
+<head>
+    <h1>اهميه التخطيط ورسم هيكل الموقع قبل البرمجه</h1>
+    <p>اسم الطالبة:نورا عصام جابر بسه</p>
+    <p>الرقم الجامعي:2504287</p>
+    <p>المقرر: تطبيقات الإنترنت والمنصات الإلكترونية</p>
+   <button id="welcome">اضغطي هنا للترحيب </button>
+    <p id="welcome"></p>
+    <button id="themeBtn">تغيير لون الخلفية </button>
+</head>
+  <hr>
+        <h2>المقدمة</h2>
+        <p>المقدمة ومفهوم هيكل الموقع</p>
+        <p>
+        في عصر التحول الرقمي، أصبحت المنصات الإلكترونية هي الواجهة الأساسية لأي مؤسسة أو مشروع.
+        ويعتقد الكثير من المبتدئين في مجال تطوير الويب أن العمل يبدأ مباشرة بفتح محرر الأكواد
+        وكتابة HTML و CSS، وهذا الاعتقاد هو السبب الرئيسي في فشل الكثير من المشاريع الإلكترونية وضياع الوقت والجهد.
+        إن عملية بناء موقع إلكتروني ناجح تشبه تماماً عملية بناء مبنى سكني، فلا يمكن وضع الطوب قبل رسم الخريطة الهندسية وتحديد الأبعاد والأساسات.
+        ومن هنا تظهر أهمية مرحلة التخطيط المسبق ورسم هيكل الموقع كمرحلة لا يمكن الاستغناء عنها.
+        </p>
+        <p>
+        يهدف هذا التقرير إلى تسليط الضوء على مفهوم تخطيط هيكل الموقع،
+        وأهميته القصوى قبل البدء في كتابة أي كود برمجي، مع التركيز بشكل خاص على دور الأدوات البصرية الحديثة مثل أداة draw.io (diagrams.net) في تنظيم وتخيل شكل المنصة الإلكترونية.
+        </p>
+    
+<hr>
+        <h2>عرض الموضوع</h2>
+        <h3>الفصل الأول: ما هو التخطيط لهيكل الموقع؟</h3>
+        <p>التخطيط لهيكل الموقع هو عملية فكرية وتنظيمية تسبق مرحلة التنفيذ البرمجي. وهو يتكون من عدة أنواع من المخططات:</p>
+        <ul>
+            <li>خريطة الموقع (Sitemap): هي الهيكل العظمي للموقع. تحدد جميع صفحات الموقع وعلاقتها الهرمية ببعضها البعض.</li>
+            <li>المخطط الانسيابي لسلوك المستخدم (User Flow): يرسم خطوات المستخدم منذ دخوله للموقع حتى تحقيق الهدف، مثل عملية الشراء أو التسجيل.</li>
+            <li>الهيكل السلكي (Wireframe):رسم تخطيطي بسيط بالأبيض والأسود، بدون ألوان أو صور، يحدد أماكن العناصر بدقة. أين سيكون شعار الموقع؟ وأين شريط التنقل؟ وأين المحتوى الرئيسي؟</li>
+        </ul>
+
+        <h3>الصفحة الثانية: أهمية التخطيط قبل كتابة كود HTML</h3>
+        <p>أولاً: تنظيم الأفكار وتوضيح الرؤية: التخطيط يجبر المطور على الإجابة على كل الأسئلة الصعبة في البداية: ما هو هدف الموقع؟ من هو الجمهور المستهدف؟</p>
+        <p>ثانياً: توفير الوقت والجهد والتكلفة: تعديل خط في رسم يستغرق ثانية واحدة، بينما تعديله بعد كتابة 500 سطر من HTML و CSS قد يستغرق ساعات.</p>
+        <p>ثالثاً: تحسين تجربة المستخدم (UX) ومحركات البحث (SEO): الموقع المخطط له جيداً يكون سهل الاستخدام، فالمستخدم يجد ما يبحث عنه في 3 نقرات على الأكثر.</p>
+        <p>رابعاً: تسهيل العمل الجماعي: المخطط البصري هو لغة مشتركة يفهمها الجميع، العميل والمصمم والمبرمج.</p>
+        <p>خامساً: الحصول على كود نظيف وقابل للتطوير: عندما يكون لديك Wireframe واضح، ستكتب header ثم nav ثم main ثم section ثم footer بترتيب منطقي.</p>
+        <p class="code-box">&lt;header&gt; + &lt;nav&gt; + &lt;div class="container"&gt; &lt;aside&gt; &lt;main&gt; &lt;/div&gt; + &lt;footer&gt;</p>
+        <h3>الصفحة الثالثة: دور المخططات البصرية وأداة draw.io</h3>
+        <p>لماذاdraw.io تحديداً؟</p>
+        <ul>
+            <li>مجانية تماماً ومفتوحة المصدر، وتعمل من المتصفح دون تحميل.</li>
+            <li>سهولة الاستخدام: واجهة سحب وإفلات بسيطة.</li>
+            <li>مكتبة ضخمة من القوالب الجاهزة.</li>
+            <li>إمكانية التخزين السحابي على Google Drive أو GitHub.</li>
+            <li>التصدير بجودة عالية كصورة PNG أو PDF.</li>
+        </ul>
+
+<hr>
+  <h3>صوره معبره عن التقرير</h3>
+    <img src="my-image.jpg" alt="أهمية التخطيط قبل كتابة الكود" width="100%">
+  <hr>
+    <h3>جدول مقارنة</h3>
+    <table >
+        <tr style="background-color: orange;">
+            <th>وجه المقارنه</th>
+            <th>بتخطيط</th>
+            <th>بدون تخطيط</th>
+        </tr>
+        <tr style="background-color: gray;">
+            <td>الوقت والتكلفة</td>
+            <td>تأخير وتكاليف إضافية</td>
+            <td>يوفر الوقت والجهد</td>
+        </tr>
+        <tr style="background-color: gray;">
+            <td>الصيانة</td>
+            <td>صعبة ومعقدة</td>
+            <td>سهلة وقابلة للتطوير</td>
+        </tr>
+    </table>
+
+  
+        <button id="toggleBtn">إظهار / إخفاء الخاتمة والمراجع</button>
+        
+    <h2 style="background-color:floralwhite;">الخاتمة</h2>
+            <p>في النهاية، يمكننا القول بأن التخطيط ليس مرحلة ثانوية أو مضيعة للوقت، بل هو جوهر عملية تطوير الويب الاحترافية. إن بناء موقع بدون رسم هيكله أولاً هو مخاطرة كبيرة تؤدي إلى موقع ضعيف وغير منظم. إن استخدام أدوات التخطيط البصري مثل draw.io يمثل الفرق بين المطور الهاوي والمطور المحترف.</p>
+           <h2 style="background-color:floralwhite;">المراجع</h2>
+            <ul>
+                <li><a href="https://www.wikipedia.org">موقع ويكيبيديا</a></li>
+                <li><a href="https://www.google.com">مرجع من جوجل</a></li>
+                <li>Principles of UX Design</li>
+            </ul>      
+    <p style="color:white; background-color:#00b894;">♡Final Task - تطبيقات الإنترنت | نورا عصام جابر بسه - 2504287♡</p>
+<script>
+document.getElementById("welcome").addEventListener("click", function() {
+    alert("أهلاً بيكي في تقرير أهمية التخطيط قبل البرمجة!");
+});
+
+ document.getElementById("toggleBtn").addEventListener("click", function() {
+        let box = document.getElementById("conclusion");
+        if (box.style.display = "none") {
+            box.style.display = "block";
+        } else {
+            box.style.display = "none";
+        }
+    }); 
+  
+  document.getElementById("themeBtn").addEventListener("click", function() {
+        document.body.classList.toggle("dark-mode");
+    });
+</script> 
+  
+</body>
+</html>
